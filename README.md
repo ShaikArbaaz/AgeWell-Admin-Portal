@@ -104,7 +104,8 @@ python app.py
 - The SQLite database goodlife_schema.db is created automatically.
 
 
-
-
+## Contributors
+- [V Shreya](https://github.com/ShreyaVijaykumar)
+- [Shaik Arbaaz](https://github.com/ShaikArbaaz)
 
 
